@@ -1,2 +1,4 @@
-github.com/richardwilkes/toolbox/v2 v2.22.0 h1:WuD1qeID26rFA0BlK3ZQS3nMeIFTjCDlKLWd1/Sf9Mk=
-github.com/richardwilkes/toolbox/v2 v2.22.0/go.mod h1:oXmo/imAJIm5UerR2qUubtcdX4OnjuZQPg4dqT/9Z/Y=
+github.com/richardwilkes/toolbox/v3 v3.0.0 h1:9DqHaaA52B75gMSo0mEFoG4WiRiMBRWPGdPXiQ/87Lo=
+github.com/richardwilkes/toolbox/v3 v3.0.0/go.mod h1:pxLELf9sunvgykkCzttyT5fv80GvrpvLFl2fNbr5lxU=
+golang.org/x/sys v0.51.0 h1:GiQbI5SIsPK6ijvHbEJTccHfVpu1NeUOzk2I0ojkU/s=
+golang.org/x/sys v0.51.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=

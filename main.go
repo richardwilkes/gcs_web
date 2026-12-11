@@ -9,8 +9,8 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/richardwilkes/toolbox/v2/xos"
-	"github.com/richardwilkes/toolbox/v2/xstrings"
+	"github.com/richardwilkes/toolbox/v3/xos"
+	"github.com/richardwilkes/toolbox/v3/xstrings"
 )
 
 //go:embed "page_references.txt"
